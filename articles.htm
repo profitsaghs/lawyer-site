@@ -1,0 +1,1371 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مقالات حقوقی | حسن رمضانی خادر</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#06213A',
+        'on-primary': '#FFFFFF',
+        'secondary': '#E5A83B',
+        'on-secondary': '#06213A',
+        'accent': '#E5A83B',
+        'on-accent': '#06213A',
+        'accent-light': '#F3C159',
+        'on-accent-light': '#06213A',
+        'surface': '#06213A',
+        'on-surface': '#FFFFFF',
+        'surface-container': '#0B2D4D',
+        'on-surface-container': '#FFFFFF',
+        'surface-elevated': '#1A324B',
+        'on-surface-elevated': '#FFFFFF',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#06213A',
+        'wood-dark': '#2A1810',
+        'wood-warm': '#4A2E1B',
+        'outline': '#E5A83B',
+        'outline-subtle': '#314863',
+        'on-surface-muted': '#D2E4FF',
+        'danger': '#BA1A1A',
+        'on-danger': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '24px',
+        'safe-zone': '1400px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '60px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    body {
+      font-family: "Vazirmatn", sans-serif;
+    }
+    @keyframes mapPulse {
+      0% { transform: scale(0.75); opacity: 0.75; }
+      70% { transform: scale(1.9); opacity: 0; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+    @keyframes pinFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes routeDash {
+      to { stroke-dashoffset: -24; }
+    }
+    .map-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mapPulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .map-pin-float {
+      animation: pinFloat 2.6s ease-in-out infinite;
+    }
+    .map-route-dash {
+      animation: routeDash 1.8s linear infinite;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+
+  <div class="min-h-[1024px] w-full bg-surface flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Top Header Bar (Responsive Shared Shell) -->
+    <header class="w-full min-h-[88px] bg-surface border-b border-outline-subtle shrink-0 z-30">
+      <div class="max-w-safe-zone mx-auto min-h-[88px] px-md xl:px-lg flex items-center justify-between gap-sm xl:gap-md">
+
+        <!-- Right: Brand Emblem + Title + Subtitle -->
+        <a href="index.html" class="flex items-center gap-sm min-w-0 group">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 xl:w-14 xl:h-14 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 64 64" class="w-11 h-11 sm:w-12 sm:h-12 xl:w-14 xl:h-14 fill-none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="28" stroke="#E5A83B" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.5"></circle>
+              <path d="M16 44C11 38 10 28 14 20M48 44C53 38 54 28 50 20" stroke="#E5A83B" stroke-width="2" stroke-linecap="round"></path>
+              <path d="M20 48C24 51 28 52 32 52C36 52 40 51 44 48" stroke="#F3C159" stroke-width="2" stroke-linecap="round"></path>
+              <line x1="32" y1="14" x2="32" y2="46" stroke="#F3C159" stroke-width="2.2" stroke-linecap="round"></line>
+              <line x1="25" y1="46" x2="39" y2="46" stroke="#E5A83B" stroke-width="2.5" stroke-linecap="round"></line>
+              <path d="M18 22H46" stroke="#F3C159" stroke-width="2" stroke-linecap="round"></path>
+              <path d="M18 22L13 33H23L18 22Z" stroke="#E5A83B" stroke-width="1.5" stroke-linejoin="round"></path>
+              <path d="M13 33C13 35.5 15.2 37 18 37C20.8 37 23 35.5 23 33" fill="#E5A83B"></path>
+              <path d="M46 22L41 33H51L46 22Z" stroke="#E5A83B" stroke-width="1.5" stroke-linejoin="round"></path>
+              <path d="M41 33C41 35.5 43.2 37 46 37C48.8 37 51 35.5 51 33" fill="#E5A83B"></path>
+              <circle cx="32" cy="13" r="2.2" fill="#F3C159"></circle>
+            </svg>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-tight whitespace-nowrap group-hover:text-accent transition-colors">حسن رمضانی خادر</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-light whitespace-nowrap">وکیل پایه یک دادگستری و مشاور حقوقی</span>
+          </div>
+        </a>
+
+        <!-- Center: Clean RTL Navigation Menu (مقالات حقوقی active) -->
+        <nav aria-label="منوی اصلی" class="hidden 2xl:flex items-center gap-lg">
+          <a href="index.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent whitespace-nowrap transition-colors duration-state-change">صفحه اصلی</a>
+          <a href="../about/AboutLawyer.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent whitespace-nowrap transition-colors duration-state-change">درباره وکیل</a>
+          <a href="../practice/PracticeAreas.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent whitespace-nowrap transition-colors duration-state-change">دعاوی و تخصص‌ها</a>
+          <a href="../online-services/OnlineServices.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent whitespace-nowrap transition-colors duration-state-change">خدمات آنلاین</a>
+          <a href="#articles-hub" data-design-text-token="label-md" class="font-label text-label-md text-accent border-b-2 border-accent pb-1 whitespace-nowrap transition-colors duration-state-change">مقالات حقوقی</a>
+          <a href="../gallery/GalleryMedia.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent whitespace-nowrap transition-colors duration-state-change">گالری و رسانه</a>
+          <a href="../contact/ContactUs.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent whitespace-nowrap transition-colors duration-state-change">تماس با ما</a>
+        </nav>
+
+        <!-- Left: Urgent Contact Box + Primary Gold CTA + Mobile Menu Button -->
+        <div class="flex items-center gap-xs xl:gap-sm shrink-0">
+          <a href="tel:09155705979" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden md:inline-flex items-center gap-xs xl:gap-sm bg-surface-container hover:bg-surface-elevated hover:border-accent hover:-translate-y-0.5 text-on-surface border border-outline font-label text-label-md px-sm xl:px-md py-sm rounded-md whitespace-nowrap transition-all duration-state-change tabular-nums">
+            <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">call</span>
+            <span data-design-text-token="label-md">تماس فوری: ۰۹۱۵۵۷۰۵۹۷۹</span>
+          </a>
+
+          <a href="../booking/OnlineBooking.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm bg-accent hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-lg text-on-accent font-label text-label-lg px-md xl:px-lg py-sm rounded-md whitespace-nowrap transition-all duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">رزرو آنلاین نوبت</span>
+          </a>
+
+          <button type="button" onclick="toggleMobileMenu()" aria-label="باز کردن منوی ناوبری" class="2xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container border border-outline-subtle text-on-surface hover:border-accent transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Mobile & Tablet Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="2xl:hidden bg-surface-container border-t border-outline-subtle px-md py-md flex flex-col gap-sm">
+        <a href="index.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent py-xs transition-colors">صفحه اصلی</a>
+        <a href="../about/AboutLawyer.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent py-xs transition-colors">درباره وکیل</a>
+        <a href="../practice/PracticeAreas.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent py-xs transition-colors">دعاوی و تخصص‌ها</a>
+        <a href="../online-services/OnlineServices.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent py-xs transition-colors">خدمات آنلاین</a>
+        <a href="#articles-hub" data-design-text-token="label-md" class="font-label text-label-md text-accent py-xs">مقالات حقوقی</a>
+        <a href="../gallery/GalleryMedia.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent py-xs transition-colors">گالری و رسانه</a>
+        <a href="../contact/ContactUs.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-accent py-xs transition-colors">تماس با ما</a>
+        <div class="pt-sm border-t border-outline-subtle flex flex-wrap gap-sm">
+          <a href="tel:09155705979" class="flex-1 text-center bg-surface hover:bg-surface-elevated border border-outline hover:border-accent text-on-surface font-label text-label-md px-md py-sm rounded-md whitespace-nowrap transition-colors">تماس فوری: ۰۹۱۵۵۷۰۵۹۷۹</a>
+          <a href="../booking/OnlineBooking.html" class="flex-1 text-center bg-accent hover:bg-accent-light text-on-accent font-label text-label-md px-md py-sm rounded-md whitespace-nowrap transition-colors">رزرو آنلاین نوبت</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. Main Legal Articles Workspace (Responsive & Up-to-date through Dey 1405) -->
+    <main id="articles-hub" class="w-full flex-1 bg-surface relative py-lg shrink-0">
+      <div class="max-w-safe-zone w-full mx-auto px-md xl:px-lg flex flex-col gap-md">
+
+        <!-- Page Header & Breadcrumb -->
+        <div class="flex flex-wrap items-end justify-between gap-md border-b border-outline-subtle/60 pb-md">
+          <div class="flex flex-col gap-xs">
+            <div class="flex flex-wrap items-center gap-xs text-on-surface-muted">
+              <a href="index.html" data-design-text-token="label-sm" class="font-label text-label-sm hover:text-accent transition-colors">صفحه اصلی</a>
+              <span class="material-symbols-outlined text-body-sm text-accent" aria-hidden="true">chevron_left</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent">مقالات و تحلیل‌های حقوقی</span>
+            </div>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+              مجله و مقالات تخصصی حقوقی (آرشیو ۱۴۰۵)
+            </h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty">
+              تحلیل کاربردی قوانین جدید ایران، بخشنامه‌های قوه قضاییه و رویه عملی محاکم تا دی ماه ۱۴۰۵
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-sm">
+            <div class="inline-flex items-center gap-xs bg-surface-container border border-outline/60 rounded-full px-md py-xs">
+              <span class="material-symbols-outlined text-body-md text-accent" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-light">به‌روزرسانی: ۷ دی ۱۴۰۵</span>
+            </div>
+            <span id="articles-count" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted bg-surface-container border border-outline-subtle rounded-full px-md py-xs tabular-nums">
+              ۷ مقاله تخصصی
+            </span>
+          </div>
+        </div>
+
+        <!-- Mode Switcher Tabs: Public Articles | Lawyer CMS Management -->
+        <div class="flex flex-wrap items-center justify-between gap-sm bg-surface-container border border-outline-subtle rounded-lg p-xs">
+          <div class="flex flex-wrap items-center gap-xs" role="tablist" aria-label="بخش‌های صفحه مقالات">
+            <button type="button" id="mode-btn-public" onclick="switchMainMode(&#39;public&#39;)" class="inline-flex items-center gap-xs bg-accent text-on-accent font-label text-label-md px-md py-sm rounded-md transition-colors cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+              <span data-design-text-token="label-md">مشاهده مقالات و اخبار حقوقی</span>
+            </button>
+            <button type="button" id="mode-btn-cms" onclick="switchMainMode(&#39;cms&#39;)" class="inline-flex items-center gap-xs text-on-surface-muted hover:text-on-surface hover:bg-surface-elevated font-label text-label-md px-md py-sm rounded-md transition-colors cursor-pointer">
+              <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">edit_document</span>
+              <span data-design-text-token="label-md">مدیریت مطالب حقوقی (ویژه وکیل)</span>
+            </button>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted px-sm hidden sm:inline">
+            درج و ویرایش مقالات، اخبار، تصاویر و هشتگ‌های تخصصی
+          </span>
+        </div>
+
+        <!-- VIEW 1: Public Articles & Legal News -->
+        <div id="public-articles-view" class="flex flex-col gap-md">
+
+          <!-- Category Filter Tabs + Live Search Bar -->
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-sm bg-surface-container/60 border border-outline-subtle rounded-lg p-sm">
+            <div class="flex flex-wrap items-center gap-xs" role="tablist" aria-label="دسته‌بندی مقالات">
+              <button type="button" onclick="filterArticles(&#39;all&#39;, this)" class="article-tab bg-accent text-on-accent font-label text-label-sm px-md py-xs rounded-md transition-colors cursor-pointer">همه مطالب</button>
+              <button type="button" onclick="filterArticles(&#39;real-estate&#39;, this)" class="article-tab text-on-surface-muted hover:text-on-surface hover:bg-surface-elevated font-label text-label-sm px-md py-xs rounded-md transition-colors cursor-pointer">ملکی و ثبتی</button>
+              <button type="button" onclick="filterArticles(&#39;cheque&#39;, this)" class="article-tab text-on-surface-muted hover:text-on-surface hover:bg-surface-elevated font-label text-label-sm px-md py-xs rounded-md transition-colors cursor-pointer">چک و بانکی</button>
+              <button type="button" onclick="filterArticles(&#39;procedure&#39;, this)" class="article-tab text-on-surface-muted hover:text-on-surface hover:bg-surface-elevated font-label text-label-sm px-md py-xs rounded-md transition-colors cursor-pointer">آیین دادرسی و ثنا</button>
+              <button type="button" onclick="filterArticles(&#39;criminal&#39;, this)" class="article-tab text-on-surface-muted hover:text-on-surface hover:bg-surface-elevated font-label text-label-sm px-md py-xs rounded-md transition-colors cursor-pointer">امور کیفری</button>
+              <button type="button" onclick="filterArticles(&#39;family&#39;, this)" class="article-tab text-on-surface-muted hover:text-on-surface hover:bg-surface-elevated font-label text-label-sm px-md py-xs rounded-md transition-colors cursor-pointer">خانواده و ارث</button>
+              <button type="button" onclick="filterArticles(&#39;news&#39;, this)" class="article-tab text-on-surface-muted hover:text-on-surface hover:bg-surface-elevated font-label text-label-sm px-md py-xs rounded-md transition-colors cursor-pointer">اخبار و بخشنامه‌ها</button>
+            </div>
+
+            <div class="relative w-full lg:w-72 shrink-0">
+              <span class="material-symbols-outlined text-title-md text-accent absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input id="article-search" type="search" oninput="searchArticles()" placeholder="جست‌وجو در عنوان، متن یا #هشتگ..." aria-label="جست‌وجو در مقالات" class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface placeholder:text-on-surface-muted/70 pr-10 pl-md py-sm text-body-sm focus:border-accent focus:ring-0">
+            </div>
+          </div>
+
+          <!-- Dynamic Featured Article Slot -->
+          <div id="featured-article-slot"></div>
+
+          <!-- Dynamic Responsive 3-Column Articles & News Grid -->
+          <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md items-stretch"></div>
+
+          <!-- Empty search state (hidden by default) -->
+          <div id="articles-empty" hidden class="bg-surface-container border border-outline-subtle rounded-lg p-lg text-center flex flex-col items-center gap-sm">
+            <span class="material-symbols-outlined text-headline-md text-accent" aria-hidden="true">article</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
+              مقاله یا خبری با این عبارت یا دسته‌بندی یافت نشد.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- VIEW 2: Lawyer CMS Management Panel (Password Protected) -->
+        <section id="lawyer-cms-view" hidden class="flex flex-col gap-md">
+
+          <!-- Password Lock Gate (No Password Hint Shown Anywhere) -->
+          <div id="cms-gate" class="bg-surface-container border border-outline rounded-lg p-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md">
+            <div class="flex items-center gap-md">
+              <div class="w-12 h-12 rounded-md bg-surface border border-outline/60 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md text-accent" aria-hidden="true">lock</span>
+              </div>
+              <div class="flex flex-col gap-xs">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">ورود به پنل مدیریت مطالب و اخبار حقوقی</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+                  برای درج مقاله جدید، انتشار خبر، بارگذاری تصویر و ویرایش مطالب، رمز عبور اختصاصی وکیل را وارد نمایید.
+                </p>
+              </div>
+            </div>
+            <form onsubmit="event.preventDefault(); unlockCmsPanel();" class="flex flex-wrap items-center gap-xs w-full sm:w-auto">
+              <input id="cms-pin-input" type="password" inputmode="numeric" maxlength="12" autocomplete="off" placeholder="رمز عبور" aria-label="رمز عبور مدیریت مطالب حقوقی" class="w-36 rounded-md bg-surface border border-outline-subtle text-on-surface px-md py-sm text-body-sm text-center tabular-nums focus:border-accent focus:ring-0">
+              <button type="submit" class="bg-accent hover:bg-accent-light text-on-accent font-label text-label-md px-lg py-sm rounded-md whitespace-nowrap transition-colors cursor-pointer">
+                ورود به پنل
+              </button>
+              <span id="cms-pin-error" hidden class="text-body-sm text-accent-light w-full sm:w-auto">رمز عبور نادرست است.</span>
+            </form>
+          </div>
+
+          <!-- Unlocked WordPress-Style CMS Dashboard -->
+          <div id="cms-panel" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-md items-start">
+
+            <!-- Left/Main Column (8 cols): Rich WordPress-Style Post Editor -->
+            <div class="lg:col-span-8 bg-surface-container border border-outline-subtle rounded-lg p-md sm:p-lg flex flex-col gap-md">
+              <div class="flex flex-wrap items-center justify-between gap-sm border-b border-outline-subtle pb-sm">
+                <div class="flex items-center gap-xs">
+                  <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">post_add</span>
+                  <h2 id="cms-editor-heading" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">افزودن نوشته یا خبر جدید</h2>
+                </div>
+                <div class="flex items-center gap-xs">
+                  <button type="button" onclick="resetCmsForm()" class="text-on-surface-muted hover:text-accent font-label text-label-sm px-sm py-xs rounded-md border border-outline-subtle cursor-pointer">نوشته جدید</button>
+                  <button type="button" onclick="lockCmsPanel()" class="text-on-surface-muted hover:text-accent font-label text-label-sm px-sm py-xs rounded-md border border-outline-subtle inline-flex items-center gap-xs cursor-pointer">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">lock</span>
+                    <span>قفل پنل</span>
+                  </button>
+                </div>
+              </div>
+
+              <input type="hidden" id="cms-edit-id" value>
+
+              <!-- Title & Post Metadata -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-sm">
+                <div class="sm:col-span-2 lg:col-span-4 flex flex-col gap-xs">
+                  <label for="cms-title" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">عنوان مقاله یا خبر</label>
+                  <input id="cms-title" type="text" placeholder="عنوان کامل و حرفه‌ای مطلب را وارد کنید..." class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-md py-sm text-body-md focus:border-accent focus:ring-0">
+                </div>
+
+                <div class="flex flex-col gap-xs">
+                  <label for="cms-post-type" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">نوع مطلب</label>
+                  <select id="cms-post-type" class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-sm py-sm text-body-sm focus:border-accent focus:ring-0">
+                    <option value="article">مقاله تخصصی</option>
+                    <option value="news">خبر / بخشنامه جدید</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-xs">
+                  <label for="cms-category" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">دسته‌بندی</label>
+                  <select id="cms-category" class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-sm py-sm text-body-sm focus:border-accent focus:ring-0">
+                    <option value="real-estate">ملکی و ثبتی</option>
+                    <option value="cheque">چک و بانکی</option>
+                    <option value="procedure">آیین دادرسی و ثنا</option>
+                    <option value="criminal">امور کیفری</option>
+                    <option value="family">خانواده و ارث</option>
+                    <option value="news">اخبار و بخشنامه‌ها</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-xs">
+                  <label for="cms-date" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">تاریخ انتشار (شمسی)</label>
+                  <input id="cms-date" type="text" value="۷ دی ۱۴۰۵" class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-sm py-sm text-body-sm tabular-nums focus:border-accent focus:ring-0">
+                </div>
+
+                <div class="flex flex-col gap-xs">
+                  <label for="cms-readtime" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">زمان مطالعه</label>
+                  <input id="cms-readtime" type="text" value="۵ دقیقه مطالعه" class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-sm py-sm text-body-sm focus:border-accent focus:ring-0">
+                </div>
+              </div>
+
+              <!-- Summary -->
+              <div class="flex flex-col gap-xs">
+                <label for="cms-summary" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">چکیده کوتاه (نمایش در کارت صفحه)</label>
+                <textarea id="cms-summary" rows="2" placeholder="خلاصه‌ای کوتاه و جذاب برای نمایش در کارت مقاله..." class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-md py-sm text-body-sm focus:border-accent focus:ring-0"></textarea>
+              </div>
+
+              <!-- WordPress-Style Rich Text Toolbar + Editor -->
+              <div class="flex flex-col gap-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">متن کامل مقاله / خبر (ویرایشگر پیشرفته)</span>
+                <div class="bg-surface border border-outline-subtle rounded-lg overflow-hidden">
+                  <!-- Formatting Toolbar -->
+                  <div class="flex flex-wrap items-center gap-xs p-xs bg-surface-elevated border-b border-outline-subtle">
+                    <button type="button" onclick="execEditorCmd(&#39;bold&#39;)" title="ضخیم" class="px-sm py-1 rounded bg-surface hover:bg-accent hover:text-on-accent text-on-surface font-bold text-body-sm cursor-pointer">B</button>
+                    <button type="button" onclick="execEditorCmd(&#39;italic&#39;)" title="مورب" class="px-sm py-1 rounded bg-surface hover:bg-accent hover:text-on-accent text-on-surface italic text-body-sm cursor-pointer">I</button>
+                    <button type="button" onclick="execEditorCmd(&#39;underline&#39;)" title="زیرخط" class="px-sm py-1 rounded bg-surface hover:bg-accent hover:text-on-accent text-on-surface underline text-body-sm cursor-pointer">U</button>
+                    <button type="button" onclick="execEditorCmd(&#39;formatBlock&#39;, &#39;h3&#39;)" title="زیرتیتر" class="px-sm py-1 rounded bg-surface hover:bg-accent hover:text-on-accent text-on-surface font-label text-label-sm cursor-pointer">تیتر</button>
+                    <button type="button" onclick="execEditorCmd(&#39;insertUnorderedList&#39;)" title="فهرست" class="px-sm py-1 rounded bg-surface hover:bg-accent hover:text-on-accent text-on-surface font-label text-label-sm cursor-pointer">لیست</button>
+                    <button type="button" onclick="insertEditorQuote()" title="نقل‌قول" class="px-sm py-1 rounded bg-surface hover:bg-accent hover:text-on-accent text-on-surface font-label text-label-sm cursor-pointer">نقل‌قول</button>
+                    <button type="button" onclick="insertEditorLink()" title="درج لینک در متن" class="px-sm py-1 rounded bg-surface hover:bg-accent hover:text-on-accent text-accent font-label text-label-sm inline-flex items-center gap-xs cursor-pointer">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">link</span>
+                      <span>لینک</span>
+                    </button>
+
+                    <!-- Font Family -->
+                    <select onchange="applyEditorFont(this.value)" aria-label="انتخاب فونت" class="rounded bg-surface border border-outline-subtle text-on-surface px-xs py-1 text-label-sm focus:border-accent focus:ring-0">
+                      <option value="Vazirmatn, sans-serif">فونت: وزیرمتن</option>
+                      <option value="Tahoma, sans-serif">فونت: تاهوما</option>
+                      <option value="Georgia, serif">فونت: کلاسیک</option>
+                      <option value="Arial, sans-serif">فونت: ساده</option>
+                    </select>
+
+                    <!-- Font Size -->
+                    <select onchange="applyEditorSize(this.value)" aria-label="اندازه فونت" class="rounded bg-surface border border-outline-subtle text-on-surface px-xs py-1 text-label-sm focus:border-accent focus:ring-0">
+                      <option value="3">سایز: معمولی (۱۶)</option>
+                      <option value="2">سایز: کوچک (۱۴)</option>
+                      <option value="4">سایز: متوسط (۱۸)</option>
+                      <option value="5">سایز: بزرگ (۲۲)</option>
+                    </select>
+
+                    <!-- Text Color -->
+                    <select onchange="execEditorCmd(&#39;foreColor&#39;, this.value)" aria-label="رنگ متن" class="rounded bg-surface border border-outline-subtle text-on-surface px-xs py-1 text-label-sm focus:border-accent focus:ring-0">
+                      <option value="#FFFFFF">رنگ: سفید</option>
+                      <option value="#F3C159">رنگ: طلایی</option>
+                      <option value="#D2E4FF">رنگ: آبی روشن</option>
+                    </select>
+                  </div>
+
+                  <!-- Editable Rich Text Area -->
+                  <div id="cms-editor" contenteditable="true" class="min-h-[180px] max-h-[340px] overflow-y-auto p-md text-body-md text-on-surface leading-relaxed focus:outline-none"><p>متن تحلیل حقوقی یا خبر جدید خود را اینجا بنویسید یا قالب‌بندی کنید...</p></div>
+                </div>
+              </div>
+
+              <!-- Media & Image Sizing Panel (WordPress Media Library Style) -->
+              <div class="bg-surface border border-outline-subtle rounded-lg p-md flex flex-col gap-sm">
+                <div class="flex items-center gap-xs">
+                  <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">image</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">تنظیمات تصویر، ابعاد و جایگذاری</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-sm items-end">
+                  <div class="sm:col-span-2 flex flex-col gap-xs">
+                    <label for="cms-image-url" class="font-label text-label-sm text-on-surface-muted">آدرس تصویر یا انتخاب از گالری</label>
+                    <input id="cms-image-url" type="text" placeholder="مثال: ../../images/hero_courtroom.jpg" class="w-full rounded-md bg-surface-container border border-outline-subtle text-on-surface px-sm py-xs text-body-sm focus:border-accent focus:ring-0">
+                  </div>
+
+                  <div class="flex flex-col gap-xs">
+                    <label for="cms-image-file" class="font-label text-label-sm text-on-surface-muted">آپلود عکس از دستگاه</label>
+                    <input id="cms-image-file" type="file" accept="image/*" onchange="handleCmsImageUpload(this)" class="w-full text-label-sm text-on-surface-muted file:ml-2 file:py-1 file:px-sm file:rounded file:border-0 file:bg-accent file:text-on-accent file:font-label file:cursor-pointer">
+                  </div>
+
+                  <div class="flex flex-col gap-xs">
+                    <label for="cms-image-preset" class="font-label text-label-sm text-on-surface-muted">تصاویر آماده سایت</label>
+                    <select id="cms-image-preset" onchange="if(this.value) document.getElementById(&#39;cms-image-url&#39;).value=this.value;" class="w-full rounded-md bg-surface-container border border-outline-subtle text-on-surface px-sm py-xs text-body-sm focus:border-accent focus:ring-0">
+                      <option value>انتخاب تصویر...</option>
+                      <option value="../../images/hero_courtroom.jpg">سالن دادگاه</option>
+                      <option value="../../images/courtroom_defense_enhanced.jpg">دفاع در محاکم</option>
+                      <option value="../../images/lawyer_navy_portrait.jpg">پرتره وکیل</option>
+                    </select>
+                  </div>
+
+                  <div class="flex flex-col gap-xs">
+                    <label for="cms-image-size" class="font-label text-label-sm text-on-surface-muted">اندازه عکس</label>
+                    <select id="cms-image-size" class="w-full rounded-md bg-surface-container border border-outline-subtle text-on-surface px-sm py-xs text-body-sm focus:border-accent focus:ring-0">
+                      <option value="100%">تمام‌عرض (۱۰۰٪)</option>
+                      <option value="75%">بزرگ (۷۵٪)</option>
+                      <option value="50%">متوسط (۵۰٪)</option>
+                      <option value="25%">کوچک (۲۵٪)</option>
+                    </select>
+                  </div>
+
+                  <div class="flex flex-col gap-xs">
+                    <label for="cms-image-align" class="font-label text-label-sm text-on-surface-muted">چینش عکس</label>
+                    <select id="cms-image-align" class="w-full rounded-md bg-surface-container border border-outline-subtle text-on-surface px-sm py-xs text-body-sm focus:border-accent focus:ring-0">
+                      <option value="center">وسط</option>
+                      <option value="right">راست</option>
+                      <option value="left">چپ</option>
+                    </select>
+                  </div>
+
+                  <div class="sm:col-span-2 flex flex-wrap items-center gap-sm">
+                    <button type="button" onclick="insertImageIntoEditor()" class="bg-surface-elevated hover:bg-accent hover:text-on-accent border border-outline-subtle text-on-surface font-label text-label-sm px-md py-xs rounded-md transition-colors cursor-pointer">
+                      درج عکس داخل متن
+                    </button>
+                    <label class="inline-flex items-center gap-xs text-body-sm text-on-surface-muted cursor-pointer">
+                      <input id="cms-use-cover" type="checkbox" checked class="rounded border-outline-subtle bg-surface-container text-accent focus:ring-0">
+                      <span>استفاده به عنوان تصویر شاخص کارت</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hashtags, Reference Link, Takeaways & Featured -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+                <div class="flex flex-col gap-xs">
+                  <label for="cms-hashtags" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">هشتگ‌ها (با فاصله یا ویرگول جدا کنید)</label>
+                  <input id="cms-hashtags" type="text" placeholder="#قانون_الزام #وکالت_مشهد #حقوقی_۱۴۰۵" class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-sm py-xs text-body-sm focus:border-accent focus:ring-0">
+                </div>
+
+                <div class="flex flex-col gap-xs">
+                  <label for="cms-ref-link" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">لینک مرجع یا بخشنامه (اختیاری)</label>
+                  <input id="cms-ref-link" type="url" placeholder="https://..." class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-sm py-xs text-body-sm text-left focus:border-accent focus:ring-0" dir="ltr">
+                </div>
+
+                <div class="sm:col-span-2 flex flex-col gap-xs">
+                  <label for="cms-points" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">نکات کلیدی و اجرایی (هر نکته در یک خط)</label>
+                  <textarea id="cms-points" rows="2" placeholder="نکته اول...
+نکته دوم..." class="w-full rounded-md bg-surface border border-outline-subtle text-on-surface px-sm py-xs text-body-sm focus:border-accent focus:ring-0"></textarea>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-md pt-sm border-t border-outline-subtle">
+                <label class="inline-flex items-center gap-xs text-body-sm text-on-surface cursor-pointer">
+                  <input id="cms-is-featured" type="checkbox" class="rounded border-outline-subtle bg-surface text-accent focus:ring-0">
+                  <span>انتشار به عنوان مطلب ویژه (بنر بالای صفحه)</span>
+                </label>
+
+                <div class="flex flex-wrap items-center gap-sm">
+                  <span id="cms-save-status" hidden class="text-body-sm text-accent-light">ذخیره و منتشر شد!</span>
+                  <button type="button" onclick="saveCmsPost()" class="inline-flex items-center gap-xs bg-accent hover:bg-accent-light text-on-accent font-label text-label-md px-lg py-sm rounded-md transition-colors cursor-pointer">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">publish</span>
+                    <span id="cms-submit-label">انتشار در سایت</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right/Side Column (4 cols): Published Posts Manager -->
+            <aside class="lg:col-span-4 bg-surface-container border border-outline-subtle rounded-lg p-md flex flex-col gap-sm">
+              <div class="flex items-center justify-between border-b border-outline-subtle pb-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">نوشته‌ها و اخبار منتشرشده</h3>
+                <span id="cms-total-badge" class="font-label text-label-sm bg-surface px-sm py-xs rounded-full text-accent border border-outline-subtle tabular-nums">۷</span>
+              </div>
+              <div id="cms-posts-list" class="flex flex-col gap-xs max-h-[620px] overflow-y-auto pr-1"></div>
+            </aside>
+
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- 3. Footer Information Grid (Responsive Shared Shell) -->
+    <footer id="contact" class="w-full min-h-[230px] bg-surface border-t border-outline-subtle shrink-0 flex items-center py-lg xl:py-md">
+      <div class="max-w-safe-zone w-full mx-auto px-md xl:px-lg">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg xl:gap-xl items-start lg:items-center">
+
+          <!-- Column 1 (Right): Animated Google-Maps-Style Mashhad Map (Imam Khomeini 55) -->
+          <div class="w-full">
+            <a href="https://neshan.org/maps/search/%D9%85%D8%B4%D9%87%D8%AF%20%D8%A7%D9%85%D8%A7%D9%85%20%D8%AE%D9%85%DB%8C%D9%86%DB%8C%2055" target="_blank" rel="noopener noreferrer" onclick="return openNeshanLocation(event, this)" class="block relative h-[156px] w-full rounded-md overflow-hidden border border-outline-subtle hover:border-accent hover:shadow-lg bg-surface-white group transition-all duration-state-change" aria-label="موقعیت دفتر در نقشه گوگل: مشهد، بلوار امام خمینی ۵۵">
+              <svg viewBox="0 0 320 156" class="w-full h-full group-hover:scale-105 transition-transform duration-state-change" xmlns="http://www.w3.org/2000/svg">
+                <rect width="320" height="156" fill="#F1F3F4"></rect>
+                <rect x="10" y="10" width="66" height="44" rx="4" fill="#E8EAED"></rect>
+                <rect x="88" y="10" width="90" height="44" rx="4" fill="#E8EAED"></rect>
+                <rect x="200" y="10" width="110" height="44" rx="4" fill="#E8EAED"></rect>
+                <rect x="10" y="78" width="66" height="46" rx="4" fill="#E8EAED"></rect>
+                <rect x="200" y="78" width="110" height="46" rx="4" fill="#E8EAED"></rect>
+                <rect x="92" y="82" width="76" height="40" rx="5" fill="#CEEAD6"></rect>
+                <text x="130" y="105" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="8.5" font-weight="600" fill="#137333">پارک جهان‌شهر</text>
+                <path d="M82 0V156" stroke="#DADCE0" stroke-width="11"></path>
+                <path d="M82 0V156" stroke="#FFFFFF" stroke-width="9"></path>
+                <path d="M190 0V156" stroke="#DADCE0" stroke-width="11"></path>
+                <path d="M190 0V156" stroke="#FFFFFF" stroke-width="9"></path>
+                <path d="M0 128H320" stroke="#DADCE0" stroke-width="9"></path>
+                <path d="M0 128H320" stroke="#FFFFFF" stroke-width="7"></path>
+                <path d="M0 64H320" stroke="#F29900" stroke-width="15"></path>
+                <path d="M0 64H320" stroke="#FDD663" stroke-width="12"></path>
+                <circle cx="268" cy="64" r="14" fill="#F29900"></circle>
+                <circle cx="268" cy="64" r="11" fill="#FDD663"></circle>
+                <circle cx="268" cy="64" r="5" fill="#CEEAD6"></circle>
+                <path d="M268 64H158" stroke="#1A73E8" stroke-width="3" stroke-dasharray="5 3" stroke-linecap="round" class="map-route-dash"></path>
+                <text x="115" y="67" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="9" font-weight="700" fill="#3C4043">بلوار امام خمینی</text>
+                <text x="268" y="45" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="8" font-weight="600" fill="#3C4043">میدان امام خمینی</text>
+                <text x="190" y="28" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="8" font-weight="600" fill="#5F6368" transform="rotate(-90 190 28)">شهید فروزنده</text>
+                <text x="82" y="102" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="8" font-weight="600" fill="#5F6368" transform="rotate(-90 82 102)">خ. رازی</text>
+                <g transform="translate(220, 84)">
+                  <rect x="0" y="0" width="16" height="16" rx="3" fill="#1A73E8"></rect>
+                  <text x="8" y="11.5" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="800" fill="#FFFFFF">M</text>
+                  <text x="20" y="11" text-anchor="start" font-family="Vazirmatn, sans-serif" font-size="8" font-weight="600" fill="#1A73E8">مترو</text>
+                </g>
+                <circle cx="158" cy="62" r="10" fill="#EA4335" opacity="0.35" class="map-pulse"></circle>
+                <g class="map-pin-float" transform="translate(146, 26)">
+                  <ellipse cx="12" cy="35" rx="6.5" ry="2.5" fill="#06213A" opacity="0.28"></ellipse>
+                  <path d="M12 0C5.37 0 0 5.37 0 12C0 20.5 12 34 12 34C12 34 24 20.5 24 12C24 5.37 18.63 0 12 0Z" fill="#EA4335" stroke="#FFFFFF" stroke-width="1.5"></path>
+                  <circle cx="12" cy="11.5" r="4.5" fill="#8C1D18"></circle>
+                  <circle cx="12" cy="11.5" r="2.2" fill="#FFFFFF"></circle>
+                </g>
+                <rect x="122" y="8" width="72" height="16" rx="8" fill="#FFFFFF" stroke="#EA4335" stroke-width="1"></rect>
+                <text x="158" y="19" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="8" font-weight="700" fill="#B31412">امام خمینی ۵۵</text>
+              </svg>
+              <div class="absolute bottom-2 inset-x-2 bg-surface-white/95 group-hover:bg-accent rounded-sm px-sm py-1 text-center border border-outline-subtle/30 transition-colors">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-white">مشهد، بلوار امام خمینی ۵۵</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Column 2: Contact Info -->
+          <div class="flex flex-col gap-md lg:border-r lg:border-outline-subtle/50 lg:pr-lg">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">اطلاعات تماس</h2>
+            <div class="flex flex-col gap-sm">
+              <a href="tel:09155705979" class="group flex items-center gap-sm text-on-surface-muted hover:text-accent transition-colors">
+                <span class="material-symbols-outlined text-title-lg text-accent group-hover:scale-110 transition-transform" aria-hidden="true">call</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">۰۹۱۵۵۷۰۵۹۷۹</span>
+              </a>
+              <a href="https://neshan.org/maps/search/%D9%85%D8%B4%D9%87%D8%AF%20%D8%A7%D9%85%D8%A7%D9%85%20%D8%AE%D9%85%DB%8C%D9%86%DB%8C%2055" target="_blank" rel="noopener noreferrer" onclick="return openNeshanLocation(event, this)" class="group flex items-center gap-sm text-on-surface-muted hover:text-accent transition-colors">
+                <span class="material-symbols-outlined text-title-lg text-accent group-hover:scale-110 transition-transform" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">آدرس: مشهد، امام خمینی ۵۵</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 3: Quick Links -->
+          <div id="practice" class="flex flex-col gap-md lg:border-r lg:border-outline-subtle/50 lg:pr-lg">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">link</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">خدمات و لینک‌های سریع</h2>
+            </div>
+            <ul class="flex flex-col gap-xs">
+              <li>
+                <a href="../real-estate/RealEstateServices.html" class="group inline-flex items-center gap-xs text-on-surface-muted hover:text-accent transition-colors">
+                  <span class="material-symbols-outlined text-body-md text-accent group-hover:-translate-x-0.5 transition-transform" aria-hidden="true">chevron_left</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">خدمات املاک</span>
+                </a>
+              </li>
+              <li>
+                <a href="../family-law/FamilyLaw.html" class="group inline-flex items-center gap-xs text-on-surface-muted hover:text-accent transition-colors">
+                  <span class="material-symbols-outlined text-body-md text-accent group-hover:-translate-x-0.5 transition-transform" aria-hidden="true">chevron_left</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">دعاوی خانواده</span>
+                </a>
+              </li>
+              <li>
+                <a href="../criminal-law/CriminalLaw.html" class="group inline-flex items-center gap-xs text-on-surface-muted hover:text-accent transition-colors">
+                  <span class="material-symbols-outlined text-body-md text-accent group-hover:-translate-x-0.5 transition-transform" aria-hidden="true">chevron_left</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md">دعاوی کیفری</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 4 (Left): About Lawyer -->
+          <div id="about" class="flex flex-col gap-sm lg:border-r lg:border-outline-subtle/50 lg:pr-lg">
+            <a href="../about/AboutLawyer.html" class="group inline-flex items-center gap-sm text-on-surface hover:text-accent transition-colors">
+              <span class="material-symbols-outlined text-title-lg text-accent group-hover:scale-110 transition-transform" aria-hidden="true">person</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md">درباره وکیل</h2>
+            </a>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty leading-relaxed">
+              آقای حسن رمضانی خادر، وکیل پایه یک دادگستری، عضو مرکز وکلای دادگستری قوه قضاییه و دانش‌آموخته کارشناسی حقوق، با ۶ سال سابقه وکالت و ۱۰۰ پرونده موفق در دعاوی ملکی، خانواده، کیفری و حقوقی در مشهد.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </footer>
+
+    <!-- 4. Bottom Legal & Action Bar (Responsive Shared Shell) -->
+    <div class="w-full min-h-[120px] bg-surface border-t border-outline-subtle shrink-0 flex items-center py-md xl:py-0">
+      <div class="max-w-safe-zone w-full mx-auto px-md xl:px-lg flex flex-wrap items-center justify-center md:justify-between gap-md">
+
+        <a href="../urgent-contact/UrgentContact.html" data-component-id="button-white-pill" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm bg-surface-white hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-lg text-on-surface-white font-label text-label-lg px-lg py-sm rounded-full shadow-md transition-all duration-state-change cursor-pointer shrink-0">
+          <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">چت آنلاین</span>
+        </a>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-center">
+          © کلیه حقوق این سایت محفوظ می‌باشد.
+        </p>
+
+        <!-- Official Iranian Trust Badges (Samandehi & eNAMAD) -->
+        <div class="flex flex-wrap items-center justify-center gap-md min-w-0 max-w-full">
+          <a id="license-samandehi-link" data-license-provider="samandehi" href="https://logo.samandehi.ir/Verify.aspx?id=000000&amp;p=000000" target="_blank" rel="noopener noreferrer" aria-label="استعلام مجوز رسمی ستاد ساماندهی پایگاه‌های اینترنتی" class="bg-surface-white rounded-md p-1.5 flex items-center justify-center h-[72px] w-[72px] border border-outline-subtle/40 hover:border-accent hover:-translate-y-0.5 hover:shadow-lg transition-all shrink-0">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QLcRXhpZgAATU0AKgAAAAgABAE7AAIAAAAGAAABSodpAAQAAAABAAABUJydAAEAAAAMAAACyOocAAcAAAEMAAAAPgAAAAAc6gAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAU2FnaHMAAAWQAwACAAAAFAAAAp6QBAACAAAAFAAAArKSkQACAAAAAzEzAACSkgACAAAAAzEzAADqHAAHAAABDAAAAZIAAAAAHOoAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIwMjY6MTI6MjMgMTI6NDU6MDUAMjAyNjoxMjoyMyAxMjo0NTowNQAAAFMAYQBnAGgAcwAAAP/hBBhodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvADw/eHBhY2tldCBiZWdpbj0n77u/JyBpZD0nVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkJz8+DQo8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIj48cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSJ1dWlkOmZhZjViZGQ1LWJhM2QtMTFkYS1hZDMxLWQzM2Q3NTE4MmYxYiIgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIi8+PHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9InV1aWQ6ZmFmNWJkZDUtYmEzZC0xMWRhLWFkMzEtZDMzZDc1MTgyZjFiIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iPjx4bXA6Q3JlYXRlRGF0ZT4yMDI2LTEyLTIzVDEyOjQ1OjA1LjEyOTwveG1wOkNyZWF0ZURhdGU+PC9yZGY6RGVzY3JpcHRpb24+PHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9InV1aWQ6ZmFmNWJkZDUtYmEzZC0xMWRhLWFkMzEtZDMzZDc1MTgyZjFiIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iPjxkYzpjcmVhdG9yPjxyZGY6U2VxIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+PHJkZjpsaT5TYWdoczwvcmRmOmxpPjwvcmRmOlNlcT4NCgkJCTwvZGM6Y3JlYXRvcj48L3JkZjpEZXNjcmlwdGlvbj48L3JkZjpSREY+PC94OnhtcG1ldGE+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPD94cGFja2V0IGVuZD0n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" alt="نشان ستاد ساماندهی پایگاه‌های اینترنتی" class="w-full h-full object-contain rounded-sm">
+          </a>
+
+          <a id="license-enamad-link" data-license-provider="enamad" href="https://trustseal.enamad.ir/?id=000000&amp;Code=000000" target="_blank" rel="noopener noreferrer" aria-label="استعلام مجوز رسمی نماد اعتماد الکترونیکی" class="bg-surface-white rounded-md p-1.5 flex items-center justify-center h-[72px] w-[72px] border border-outline-subtle/40 hover:border-accent hover:-translate-y-0.5 hover:shadow-lg transition-all shrink-0">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QLcRXhpZgAATU0AKgAAAAgABAE7AAIAAAAGAAABSodpAAQAAAABAAABUJydAAEAAAAMAAACyOocAAcAAAEMAAAAPgAAAAAc6gAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAU2FnaHMAAAWQAwACAAAAFAAAAp6QBAACAAAAFAAAArKSkQACAAAAAzk2AACSkgACAAAAAzk2AADqHAAHAAABDAAAAZIAAAAAHOoAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIwMjY6MTI6MjMgMTI6NDM6NDgAMjAyNjoxMjoyMyAxMjo0Mzo0OAAAAFMAYQBnAGgAcwAAAP/hBBhodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvADw/eHBhY2tldCBiZWdpbj0n77u/JyBpZD0nVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkJz8+DQo8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIj48cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSJ1dWlkOmZhZjViZGQ1LWJhM2QtMTFkYS1hZDMxLWQzM2Q3NTE4MmYxYiIgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIi8+PHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9InV1aWQ6ZmFmNWJkZDUtYmEzZC0xMWRhLWFkMzEtZDMzZDc1MTgyZjFiIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iPjx4bXA6Q3JlYXRlRGF0ZT4yMDI2LTEyLTIzVDEyOjQzOjQ4Ljk1NTwveG1wOkNyZWF0ZURhdGU+PC9yZGY6RGVzY3JpcHRpb24+PHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9InV1aWQ6ZmFmNWJkZDUtYmEzZC0xMWRhLWFkMzEtZDMzZDc1MTgyZjFiIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iPjxkYzpjcmVhdG9yPjxyZGY6U2VxIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+PHJkZjpsaT5TYWdoczwvcmRmOmxpPjwvcmRmOlNlcT4NCgkJCTwvZGM6Y3JlYXRvcj48L3JkZjpEZXNjcmlwdGlvbj48L3JkZjpSREY+PC94OnhtcG1ldGE+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPD94cGFja2V0IGVuZD0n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" alt="نماد اعتماد الکترونیکی" class="w-full h-full object-contain rounded-sm">
+          </a>
+        </div>
+
+        <a href="../online-services/OnlineServices.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm bg-accent hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-lg text-on-accent font-label text-label-lg px-lg py-sm rounded-full shadow-md transition-all duration-state-change cursor-pointer shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+          <span data-design-text-token="label-lg">رزرو آنلاین نوبت</span>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Interactive Article Reader Modal (Responsive & Scrollable) -->
+  <div id="article-modal" hidden class="fixed inset-0 z-50 bg-surface/85 backdrop-blur-sm flex items-center justify-center p-md" onclick="if (event.target === this) closeArticleModal()">
+    <div class="bg-surface-container border border-outline rounded-lg max-w-2xl w-full max-h-[921px] overflow-y-auto p-lg sm:p-xl shadow-2xl flex flex-col gap-md" data-stitch-vh="max-h-[921px]===max-h-[90vh]">
+      <div class="flex items-start justify-between gap-md border-b border-outline-subtle pb-md">
+        <div class="flex flex-col gap-xs">
+          <span id="modal-category" data-design-text-token="label-sm" class="font-label text-label-sm text-accent"></span>
+          <h2 id="modal-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-snug"></h2>
+        </div>
+        <button type="button" onclick="closeArticleModal()" aria-label="بستن مقاله" class="text-on-surface-muted hover:text-accent p-xs cursor-pointer shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div id="modal-cover-wrap" hidden class="w-full">
+        <img id="modal-cover-img" src alt class="rounded-md border border-outline-subtle max-h-72 object-cover">
+      </div>
+
+      <div id="modal-body" class="flex flex-col gap-sm text-body-md text-on-surface-muted leading-relaxed"></div>
+
+      <div id="modal-points-wrap" class="bg-surface border border-outline-subtle rounded-md p-md flex flex-col gap-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-accent">نکات کاربردی و اجرایی</span>
+        <ul id="modal-points" class="flex flex-col gap-xs list-disc pr-md text-body-sm text-on-surface-muted"></ul>
+      </div>
+
+      <div id="modal-meta-extra" class="flex flex-wrap items-center justify-between gap-sm">
+        <div id="modal-hashtags" class="flex flex-wrap items-center gap-xs"></div>
+        <a id="modal-ref-link" hidden href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs text-accent hover:text-accent-light font-label text-label-sm underline">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+          <span>مشاهده منبع / بخشنامه مرتبط</span>
+        </a>
+      </div>
+
+      <div class="pt-md border-t border-outline-subtle flex flex-wrap items-center justify-between gap-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">
+          نگارش: حسن رمضانی خادر • وکیل پایه یک مرکز وکلای دادگستری قوه قضاییه
+        </span>
+        <a href="../booking/OnlineBooking.html" class="inline-flex items-center gap-xs bg-accent hover:bg-accent-light text-on-accent font-label text-label-md px-md py-sm rounded-md transition-colors">
+          <span data-design-text-token="label-md">مشاوره تخصصی در این موضوع</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileMenu() {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (drawer) drawer.hidden = !drawer.hidden;
+    }
+
+    var STORAGE_KEY = 'lawyer_articles_cms_1405_v1';
+    var CATEGORY_LABELS = {
+      'real-estate': 'ملکی و ثبتی',
+      'cheque': 'چک و بانکی',
+      'procedure': 'آیین دادرسی و ثنا',
+      'criminal': 'امور کیفری',
+      'family': 'خانواده و ارث',
+      'news': 'اخبار و بخشنامه‌ها'
+    };
+
+    var DEFAULT_ARTICLES = [
+      {
+        id: 'featured',
+        postType: 'article',
+        category: 'real-estate',
+        date: '۵ دی ۱۴۰۵',
+        readTime: '۷ دقیقه مطالعه',
+        isFeatured: true,
+        title: 'قانون الزام به ثبت رسمی معاملات اموال غیرمنقول در سال ۱۴۰۵؛ پایان ریسک قولنامه‌های عادی و نکات ماده ۱۰',
+        summary: 'بررسی آثار حقوقی اجرای کامل قانون الزام به ثبت رسمی معاملات، تکلیف اسناد عادی پیشین، ثبت ادعا در سامانه ساماندهی و الزامات تنظیم قرارداد یکسان در دفاتر اسناد رسمی و مشاوران املاک.',
+        bodyHtml: '<p>با اجرایی شدن کامل قانون الزام به ثبت رسمی معاملات اموال غیرمنقول و راه‌اندازی سامانه ساماندهی اسناد غیررسمی، هرگونه نقل‌وانتقال مالکیت، پیش‌فروش، رهن و اجاره بیش از دو سال برای املاک دارای سند حدنگار (تک‌برگ) باید از طریق سامانه ثبت الکترونیک اسناد و در دفاتر اسناد رسمی به ثبت برسد.</p><p>بر اساس ماده ۱۰ این قانون، دارندگان اسناد عادی و قولنامه‌های قدیمی موظف‌اند در مهلت مقرر قانونی ادعای خود را در سامانه مربوطه ثبت کرده و سپس از طریق دفتر اسناد رسمی یا طرح دعوای الزام به تنظیم سند رسمی در دادگاه اقدام کنند؛ در غیر این صورت در برابر معاملات رسمی بعدی قابلیت استناد نخواهند داشت.</p>',
+        points: [
+          'پیش از پرداخت بیعانه در بنگاه املاک، حتماً استعلام ثبتی و تطبیق شناسه یکتای سند حدنگار را دریافت کنید.',
+          'در قراردادهای یکسان سامانه کاتب و خودنویس، زمان دقیق حضور در دفترخانه و وجه التزام تأخیر را به صورت صریح درج نمایید.',
+          'برای قولنامه‌های عادی سنوات قبل، پیش از انقضای مهلت ماده ۱۰ نسبت به ثبت ادعا و طرح دعوای تنفیذ اقدام کنید.'
+        ],
+        hashtags: ['#قانون_الزام', '#اسناد_رسمی', '#ملکی_۱۴۰۵'],
+        imageUrl: '',
+        imageWidth: '100%',
+        imageAlign: 'center',
+        refLink: ''
+      },
+      {
+        id: 'sayadi',
+        postType: 'article',
+        category: 'cheque',
+        date: '۲۸ آذر ۱۴۰۵',
+        readTime: '۶ دقیقه مطالعه',
+        isFeatured: false,
+        title: 'اجراییه مستقیم چک صیادی (ماده ۲۳) و مسدودی یکپارچه حساب‌ها در سال ۱۴۰۵',
+        summary: 'شرایط صدور اجراییه مستقیم بدون دادرسی طولانی، الزام ثبت در سامانه صیاد، آثار گواهی عدم پرداخت دارای کد رهگیری و مهلت ۶ ماهه طرح شکایت کیفری.',
+        bodyHtml: '<p>مطابق اصلاحات قانون صدور چک و رویه اجرایی محاکم تا سال ۱۴۰۵، دارنده چک صیادی ثبت‌شده در سامانه صیاد می‌تواند در صورت برگشت خوردن چک به دلیل کسر موجودی، بدون نیاز به تقدیم دادخواست و پرداخت هزینه دادرسی طولانی، مستقیماً از دادگاه درخواست صدور اجراییه نماید.</p><p>شرط اصلی بهره‌مندی از اجراییه مستقیم ماده ۲۳ آن است که چک در وجه شخص معین صادر و در سامانه صیاد تأیید شده باشد، گواهی عدم پرداخت دارای کد رهگیری از بانک اخذ گردد و در متن چک قید مشروط یا بابت تضمین درج نشده باشد.</p>',
+        points: [
+          'پس از صدور اجراییه، تمامی حساب‌های بانکی صادرکننده در شبکه بانکی کشور به صورت یکپارچه تا سقف مبلغ چک مسدود می‌شود.',
+          'برای طرح شکایت کیفری چک بلامحل، رعایت مهلت ۶ ماهه از تاریخ سررسید برای برگشت و ۶ ماه از تاریخ گواهی عدم پرداخت ضروری است.',
+          'امکان مطالبه خسارت تأخیر تادیه بر اساس شاخص تورم بانک مرکزی از تاریخ سررسید چک در دادخواست حقوقی وجود دارد.'
+        ],
+        hashtags: ['#چک_صیادی', '#ماده_۲۳', '#اجراییه_مستقیم'],
+        imageUrl: '',
+        imageWidth: '100%',
+        imageAlign: 'center',
+        refLink: ''
+      },
+      {
+        id: 'sana',
+        postType: 'article',
+        category: 'procedure',
+        date: '۱۹ آذر ۱۴۰۵',
+        readTime: '۵ دقیقه مطالعه',
+        isFeatured: false,
+        title: 'مدیریت ابلاغیه‌های الکترونیک در سامانه ثنا (عدل ایران) و مهلت‌های اعتراض در ۱۴۰۵',
+        summary: 'چگونه از ابلاغ قانونی و واقعی در سامانه ثنا مطلع شویم تا مهلت ۲۰ روزه تجدیدنظرخواهی یا ۱۰ روزه واخواهی به دلیل بی‌اطلاعی از دست نرود.',
+        bodyHtml: '<p>در نظام دادرسی الکترونیک قوه قضاییه، تمامی اخطاریه‌ها، احضاریه‌ها، قرارها و دادنامه‌ها منحصراً از طریق درگاه عدل ایران و حساب کاربری ثنا ابلاغ می‌شوند. مطابق قانون آیین دادرسی مدنی، ارسال پیامک اطلاع‌رسانی صرفاً جنبه کمکی دارد و ملاک احتساب مواعد قانونی، تاریخ بارگذاری اوراق در پروفایل ثناست.</p><p>چنانچه مخاطب در بازه زمانی مقرر وارد سامانه شده و ابلاغیه را مشاهده کند، ابلاغ «واقعی» تلقی می‌شود و حق واخواهی برای رأی غیابی منتفی می‌گردد؛ در حالی که عدم مشاهده به منزله ابلاغ «قانونی» بوده و مواعد تجدیدنظرخواهی ۲۰ روزه از تاریخ درج محاسبه می‌شود.</p>',
+        points: [
+          'شماره تلفن همراه ثبت‌شده در سامانه ثنا را همیشه فعال نگه دارید و هفته‌ای یک‌بار صندوق ابلاغ‌ها را بررسی کنید.',
+          'مهلت واخواهی و تجدیدنظرخواهی برای اشخاص مقیم ایران ۲۰ روز از تاریخ ابلاغ است و تأخیر حتی یک روزه موجب رد قرار می‌شود.',
+          'تقدیم لایحه دفاعیه، درخواست استمهال و پیگیری روند پرونده از طریق دفاتر خدمات الکترونیک قضایی یا وکیل پایه یک انجام می‌پذیرد.'
+        ],
+        hashtags: ['#سامانه_ثنا', '#عدل_ایران', '#مهلت_اعتراض'],
+        imageUrl: '',
+        imageWidth: '100%',
+        imageAlign: 'center',
+        refLink: ''
+      },
+      {
+        id: 'khal-yad',
+        postType: 'article',
+        category: 'real-estate',
+        date: '۱۰ آذر ۱۴۰۵',
+        readTime: '۵ دقیقه مطالعه',
+        isFeatured: false,
+        title: 'شرایط دعوای خلع ید، قلع‌وقمع بنا و تفاوت آن با تصرف عدوانی در رویه قضایی',
+        summary: 'شناخت دقیق ارکان دعوای خلع ید، ضرورت داشتن سند مالکیت رسمی و انتخاب مسیر حقوقی یا کیفری مناسب برای بازپس‌گیری سریع ملک و مطالبه اجرت‌المثل.',
+        bodyHtml: '<p>دعوای خلع ید زمانی مطرح می‌شود که مالک دارای سند رسمی بخواهد متصرف غیرمجاز را از ملک خود اخراج کند. بر خلاف تصرف عدوانی که نیاز به اثبات مالکیت رسمی ندارد و صرف سبق تصرف خواهان کفایت می‌کند، در دعوای خلع ید ارائه سند رسمی مالکیت یا گواهی انحصار وراثت الزامی است.</p><p>در صورتی که متصرف در ملک مورد نظر ساخت‌وساز غیرمجاز انجام داده یا غرس اشجار کرده باشد، خواهان باید هم‌زمان با خواسته خلع ید، قلع‌وقمع بنا و مطالبه اجرت‌المثل ایام تصرف را نیز از دادگاه مطالبه کند تا در یک دادرسی جامع به نتیجه برسد.</p>',
+        points: [
+          'پیش از طرح خلع ید علیه مستأجر، ابتدا باید از طریق اظهارنامه یا دادگاه پایان مدت اجاره و عدم تمدید را احراز نمایید.',
+          'در املاک مشاعی، هر یک از شرکا به تنهایی می‌تواند دعوای خلع ید علیه متصرف یا حتی شریک متصرف اقامه کند.',
+          'اگر تصرف بدون رضایت و به تازگی رخ داده باشد، شکایت کیفری تصرف عدوانی مسیر سریع‌تری نسبت به دادخواست حقوقی دارد.'
+        ],
+        hashtags: ['#خلع_ید', '#تصرف_عدوانی', '#دعاوی_ملکی'],
+        imageUrl: '',
+        imageWidth: '100%',
+        imageAlign: 'center',
+        refLink: ''
+      },
+      {
+        id: 'fraud',
+        postType: 'article',
+        category: 'criminal',
+        date: '۲۵ آبان ۱۴۰۵',
+        readTime: '۷ دقیقه مطالعه',
+        isFeatured: false,
+        title: 'دفاع در پرونده‌های کلاهبرداری رایانه‌ای، انتقال مال غیر و استناد به ادله دیجیتال',
+        summary: 'بررسی عنصر مادی و معنوی جرم کلاهبرداری، جمع‌آوری مستندات بانکی و پیامکی معتبر و دفاع مؤثر در مرحله تحقیقات مقدماتی بازپرسی و دادگاه کیفری.',
+        bodyHtml: '<p>تحقق جرم کلاهبرداری و کلاهبرداری رایانه‌ای مستلزم توسل به وسایل متقلبانه، ایجاد فریب در مال‌باخته و بردن مال غیر است. در پرونده‌های فروش مال غیر یا معاملات صوری، جمع‌آوری مستندات ثبتی، پرینت گردش حساب بانکی و ادله دیجیتال در دادسرا نقش تعیین‌کننده‌ای در صدور قرار تأمین مناسب و جلب یا قرار منع تعقیب دارد.</p><p>از منظر دفاعی، تفکیک دقیق «اختلاف حقوقی ناشی از عدم ایفای تعهد قراردادی» از «سوءنیت مجرمانه در کلاهبرداری» کلید موفقیت متهم در مرحله بازپرسی است؛ زیرا صرف نقض قرارداد بدون مانور متقلبانه جرم محسوب نمی‌شود.</p>',
+        points: [
+          'اسکرین‌شات‌ها، رسیدهای کارت‌به‌کارت و مکاتبات پیام‌رسان‌ها را با حفظ اصالت برای ارائه به پلیس فتا و بازپرس مستندسازی کنید.',
+          'در پرونده‌های انتقال مال غیر، تقاضای تأمین خواسته یا دستور موقت منع نقل‌وانتقال ملک هم‌زمان با شکواییه ضروری است.',
+          'حضور وکیل مدافع از اولین جلسه تفهیم اتهام در دادسرا از صدور قرارهای سنگین بازداشت یا وثیقه نامتناسب پیشگیری می‌کند.'
+        ],
+        hashtags: ['#کلاهبرداری', '#ادله_دیجیتال', '#دعاوی_کیفری'],
+        imageUrl: '',
+        imageWidth: '100%',
+        imageAlign: 'center',
+        refLink: ''
+      },
+      {
+        id: 'mehrieh',
+        postType: 'article',
+        category: 'family',
+        date: '۱۲ آبان ۱۴۰۵',
+        readTime: '۵ دقیقه مطالعه',
+        isFeatured: false,
+        title: 'مطالبه مهریه از طریق اجرای ثبت یا دادگاه خانواده؛ توقیف اموال و اعسار در ۱۴۰۵',
+        summary: 'مقایسه اقدام از طریق دایره اجرای ثبت اسناد رسمی و دادگاه خانواده، استعلام دارایی‌های محکوم‌علیه، مستثنیات دین و شرایط تقسیط مهریه.',
+        bodyHtml: '<p>برای مطالبه مهریه عندالمطالبه، زوجه ابتدا باید از طریق دفترخانه ثبت ازدواج درخواست صدور اجراییه در اداره اجرای ثبت اسناد رسمی نماید. از مزایای اقدام ثبتی می‌توان به امکان ممنوع‌الخروجی فوری زوج و استعلام الکترونیک حساب‌های بانکی، خودرو و املاک ثبت‌شده اشاره کرد.</p><p>چنانچه اموال قابل توقیفی در اجرای ثبت شناسایی نشود یا موضوع به تقسیط و اعسار کشیده شود، گواهی عدم وجود مال از اجرای ثبت اخذ شده و ادامه رسیدگی در دادگاه خانواده دنبال می‌شود. خودروی متعارف یا منزل مسکونی در شأن محکوم‌علیه جزو مستثنیات دین محسوب می‌گردد.</p>',
+        points: [
+          'ارائه پلاک ثبتی ملک یا شماره حساب مشخص در اجرای ثبت، فرآیند توقیف را به چند روز کاهش می‌دهد.',
+          'زوج برای طرح دادخواست اعسار باید فهرست کامل دارایی‌ها و استشهادیه معتبر به دادگاه خانواده ارائه دهد.',
+          'تغییرات نرخ سکه در محاسبه اقساط مهریه بر اساس رأی قطعی دادگاه و توانایی مالی محکوم‌علیه قابل تعدیل است.'
+        ],
+        hashtags: ['#مهریه', '#اجرای_ثبت', '#اعسار'],
+        imageUrl: '',
+        imageWidth: '100%',
+        imageAlign: 'center',
+        refLink: ''
+      },
+      {
+        id: 'faskh',
+        postType: 'article',
+        category: 'real-estate',
+        date: '۳ آبان ۱۴۰۵',
+        readTime: '۶ دقیقه مطالعه',
+        isFeatured: false,
+        title: 'فسخ مبایعه‌نامه و پیش‌فروش ساختمان؛ نحوه مطالبه خسارت تأخیر و وجه التزام',
+        summary: 'تفاوت حق فسخ قانونی و قراردادی، ضرورت ارسال اظهارنامه رسمی پیش از طرح دعوای تنفیذ فسخ و محاسبه دقیق وجه التزام روزانه در تأخیر تحویل.',
+        bodyHtml: '<p>فسخ قرارداد به معنای انحلال یک‌جانبه عقد به استناد خیارات قانونی (مانند خیار غبن، تدلیس یا عیب) یا شروط مندرج در مبایعه‌نامه (مانند عدم پرداخت ثمن در موعد مقرر) است. نکته کلیدی در رویه قضایی این است که فسخ یک عمل حقوقی یک‌جانبه (ایقاع) است و دادگاه صرفاً آن را «تنفیذ» و اعلام می‌کند.</p><p>بنابراین، ذی‌نفع پیش از تقدیم دادخواست تنفیذ فسخ، باید اراده خود مبنی بر فسخ را به صورت رسمی و از طریق ارسال اظهارنامه قضایی به طرف مقابل اعلام نماید. همچنین اگر خریدار قصد حفظ قرارداد و دریافت خسارت دارد، می‌تواند هم‌زمان دعوای الزام به تنظیم سند رسمی و مطالبه وجه التزام روزانه را مطرح کند.</p>',
+        points: [
+          'پیش از ارسال اظهارنامه فسخ، حتماً وجود شرط فسخ صریح یا خیار قانونی را با بررسی متن مبایعه‌نامه احراز کنید.',
+          'در قراردادهای پیش‌فروش، مطالبه هم‌زمان اصل ثمن و وجه التزام قراردادی نیازمند تنظیم صحیح خواسته در دادخواست است.',
+          'جمع بین خواسته «تنفیذ فسخ» و «الزام به ایفای تعهد» در یک دادخواست ممکن نیست و باید به صورت صحیح طرح شود.'
+        ],
+        hashtags: ['#فسخ_قرارداد', '#مبایعه_نامه', '#وجه_التزام'],
+        imageUrl: '',
+        imageWidth: '100%',
+        imageAlign: 'center',
+        refLink: ''
+      }
+    ];
+
+    var activeCategory = 'all';
+    var cmsUnlocked = false;
+
+    function loadArticles() {
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {}
+      return DEFAULT_ARTICLES.slice();
+    }
+
+    function saveArticles(list) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderPublicArticles() {
+      var list = loadArticles();
+      var query = (document.getElementById('article-search').value || '').trim();
+      var featuredSlot = document.getElementById('featured-article-slot');
+      var grid = document.getElementById('articles-grid');
+      var emptyBox = document.getElementById('articles-empty');
+
+      featuredSlot.innerHTML = '';
+      grid.innerHTML = '';
+
+      var filtered = list.filter(function (item) {
+        var matchCat = activeCategory === 'all' || item.category === activeCategory;
+        var hay = (item.title + ' ' + item.summary + ' ' + (item.hashtags || []).join(' ')).toLowerCase();
+        var matchQuery = !query || hay.indexOf(query.toLowerCase()) !== -1;
+        return matchCat && matchQuery;
+      });
+
+      var featuredItem = filtered.find(function (x) { return x.isFeatured; }) || null;
+      var gridItems = filtered.filter(function (x) { return !featuredItem || x.id !== featuredItem.id; });
+
+      if (featuredItem) {
+        var catLabel = CATEGORY_LABELS[featuredItem.category] || 'حقوقی';
+        var badgeLabel = featuredItem.postType === 'news' ? 'خبر ویژه ۱۴۰۵' : 'تحلیل ویژه دی ۱۴۰۵';
+        var coverHtml = featuredItem.imageUrl
+          ? '<img src="' + escapeHtml(featuredItem.imageUrl) + '" alt="' + escapeHtml(featuredItem.title) + '" class="w-full lg:w-64 h-44 rounded-md object-cover border border-outline-subtle shrink-0">'
+          : '';
+        var tagsHtml = (featuredItem.hashtags || []).slice(0, 4).map(function (t) {
+          return '<button type="button" onclick="searchByHashtag(\'' + escapeHtml(t) + '\')" class="font-label text-label-sm text-accent-light hover:text-accent cursor-pointer">' + escapeHtml(t) + '</button>';
+        }).join(' ');
+
+        featuredSlot.innerHTML =
+          '<article class="bg-surface-container border border-outline rounded-lg p-md sm:p-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-md lg:gap-lg hover:border-accent transition-colors duration-state-change">' +
+            coverHtml +
+            '<div class="flex flex-col gap-sm max-w-4xl flex-1">' +
+              '<div class="flex flex-wrap items-center gap-xs sm:gap-sm">' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm bg-accent text-on-accent px-sm py-xs rounded-full">' + badgeLabel + '</span>' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-light bg-surface px-sm py-xs rounded-full border border-outline-subtle">' + escapeHtml(catLabel) + '</span>' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted inline-flex items-center gap-xs">' +
+                  '<span class="material-symbols-outlined text-body-md text-accent" aria-hidden="true">schedule</span>' + escapeHtml(featuredItem.readTime) +
+                '</span>' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted inline-flex items-center gap-xs tabular-nums">' +
+                  '<span class="material-symbols-outlined text-body-md text-accent" aria-hidden="true">calendar_today</span>' + escapeHtml(featuredItem.date) +
+                '</span>' +
+              '</div>' +
+              '<h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-snug">' + escapeHtml(featuredItem.title) + '</h2>' +
+              '<p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">' + escapeHtml(featuredItem.summary) + '</p>' +
+              (tagsHtml ? '<div class="flex flex-wrap items-center gap-sm">' + tagsHtml + '</div>' : '') +
+            '</div>' +
+            '<button type="button" onclick="openArticleModal(\'' + escapeHtml(featuredItem.id) + '\')" class="w-full lg:w-auto inline-flex items-center justify-center gap-sm bg-accent hover:bg-accent-light hover:-translate-y-0.5 text-on-accent font-label text-label-md px-lg py-sm rounded-md whitespace-nowrap transition-all duration-state-change cursor-pointer shrink-0">' +
+              '<span data-design-text-token="label-md">مطالعه تحلیل کامل</span>' +
+              '<span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>' +
+            '</button>' +
+          '</article>';
+      }
+
+      gridItems.forEach(function (item) {
+        var catLabel = CATEGORY_LABELS[item.category] || 'حقوقی';
+        var typeTag = item.postType === 'news' ? 'خبر • ' : '';
+        var imgBlock = item.imageUrl
+          ? '<img src="' + escapeHtml(item.imageUrl) + '" alt="' + escapeHtml(item.title) + '" class="w-full h-36 rounded-md object-cover border border-outline-subtle">'
+          : '';
+        var tagsHtml = (item.hashtags || []).slice(0, 3).map(function (t) {
+          return '<button type="button" onclick="searchByHashtag(\'' + escapeHtml(t) + '\')" class="font-label text-label-sm text-accent-light hover:text-accent cursor-pointer">' + escapeHtml(t) + '</button>';
+        }).join(' ');
+
+        var card = document.createElement('article');
+        card.className = 'bg-surface-container border border-outline-subtle hover:border-outline rounded-lg p-md sm:p-lg flex flex-col justify-between gap-md transition-colors duration-state-change';
+        card.innerHTML =
+          '<div class="flex flex-col gap-sm">' +
+            imgBlock +
+            '<div class="flex items-center justify-between gap-sm">' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-light bg-surface px-sm py-xs rounded-full border border-outline-subtle">' + typeTag + escapeHtml(catLabel) + '</span>' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">' + escapeHtml(item.readTime) + '</span>' +
+            '</div>' +
+            '<h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-snug">' + escapeHtml(item.title) + '</h3>' +
+            '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty leading-relaxed">' + escapeHtml(item.summary) + '</p>' +
+            (tagsHtml ? '<div class="flex flex-wrap items-center gap-xs">' + tagsHtml + '</div>' : '') +
+          '</div>' +
+          '<footer class="pt-sm border-t border-outline-subtle/60 flex items-center justify-between gap-sm">' +
+            '<span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted tabular-nums">' + escapeHtml(item.date) + '</span>' +
+            '<button type="button" onclick="openArticleModal(\'' + escapeHtml(item.id) + '\')" class="inline-flex items-center gap-xs text-accent hover:text-accent-light font-label text-label-md transition-colors cursor-pointer">' +
+              '<span data-design-text-token="label-md">مطالعه مقاله</span>' +
+              '<span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>' +
+            '</button>' +
+          '</footer>';
+        grid.appendChild(card);
+      });
+
+      if (filtered.length === 0) {
+        emptyBox.removeAttribute('hidden');
+      } else {
+        emptyBox.setAttribute('hidden', '');
+      }
+
+      var countEl = document.getElementById('articles-count');
+      if (countEl) {
+        countEl.textContent = filtered.length.toLocaleString('fa-IR') + ' مقاله و خبر';
+      }
+    }
+
+    function filterArticles(category, btn) {
+      activeCategory = category;
+      document.querySelectorAll('.article-tab').forEach(function (tab) {
+        tab.classList.remove('bg-accent', 'text-on-accent');
+        tab.classList.add('text-on-surface-muted');
+      });
+      if (btn) {
+        btn.classList.add('bg-accent', 'text-on-accent');
+        btn.classList.remove('text-on-surface-muted');
+      }
+      renderPublicArticles();
+    }
+
+    function searchArticles() {
+      renderPublicArticles();
+    }
+
+    function searchByHashtag(tag) {
+      var input = document.getElementById('article-search');
+      if (input) {
+        input.value = tag;
+        renderPublicArticles();
+      }
+    }
+
+    function openArticleModal(id) {
+      var list = loadArticles();
+      var data = list.find(function (x) { return x.id === id; });
+      if (!data) return;
+
+      var catLabel = CATEGORY_LABELS[data.category] || 'حقوقی';
+      document.getElementById('modal-category').textContent = catLabel + ' • ' + data.date + ' • ' + data.readTime;
+      document.getElementById('modal-title').textContent = data.title;
+
+      var coverWrap = document.getElementById('modal-cover-wrap');
+      var coverImg = document.getElementById('modal-cover-img');
+      if (data.imageUrl) {
+        coverImg.src = data.imageUrl;
+        coverImg.alt = data.title;
+        coverImg.style.width = data.imageWidth || '100%';
+        coverImg.style.margin = data.imageAlign === 'center' ? '0 auto' : (data.imageAlign === 'left' ? '0 auto 0 0' : '0 0 0 auto');
+        coverWrap.removeAttribute('hidden');
+      } else {
+        coverWrap.setAttribute('hidden', '');
+      }
+
+      document.getElementById('modal-body').innerHTML = data.bodyHtml || '';
+
+      var pointsWrap = document.getElementById('modal-points-wrap');
+      var pointsEl = document.getElementById('modal-points');
+      pointsEl.innerHTML = '';
+      if (data.points && data.points.length > 0) {
+        data.points.forEach(function (pt) {
+          var li = document.createElement('li');
+          li.textContent = pt;
+          pointsEl.appendChild(li);
+        });
+        pointsWrap.removeAttribute('hidden');
+      } else {
+        pointsWrap.setAttribute('hidden', '');
+      }
+
+      var tagsWrap = document.getElementById('modal-hashtags');
+      tagsWrap.innerHTML = (data.hashtags || []).map(function (t) {
+        return '<span class="font-label text-label-sm bg-surface px-sm py-xs rounded-full border border-outline-subtle text-accent-light">' + escapeHtml(t) + '</span>';
+      }).join(' ');
+
+      var refEl = document.getElementById('modal-ref-link');
+      if (data.refLink) {
+        refEl.href = data.refLink;
+        refEl.removeAttribute('hidden');
+      } else {
+        refEl.setAttribute('hidden', '');
+      }
+
+      document.getElementById('article-modal').removeAttribute('hidden');
+    }
+
+    function closeArticleModal() {
+      document.getElementById('article-modal').setAttribute('hidden', '');
+    }
+
+    // --- Mode Switcher & Lawyer CMS (WordPress-Style) ---
+    function switchMainMode(mode) {
+      var pubView = document.getElementById('public-articles-view');
+      var cmsView = document.getElementById('lawyer-cms-view');
+      var btnPub = document.getElementById('mode-btn-public');
+      var btnCms = document.getElementById('mode-btn-cms');
+
+      if (mode === 'cms') {
+        pubView.setAttribute('hidden', '');
+        cmsView.removeAttribute('hidden');
+        btnCms.classList.add('bg-accent', 'text-on-accent');
+        btnCms.classList.remove('text-on-surface-muted');
+        btnPub.classList.remove('bg-accent', 'text-on-accent');
+        btnPub.classList.add('text-on-surface-muted');
+        if (cmsUnlocked) {
+          renderCmsPostsList();
+        }
+      } else {
+        cmsView.setAttribute('hidden', '');
+        pubView.removeAttribute('hidden');
+        btnPub.classList.add('bg-accent', 'text-on-accent');
+        btnPub.classList.remove('text-on-surface-muted');
+        btnCms.classList.remove('bg-accent', 'text-on-accent');
+        btnCms.classList.add('text-on-surface-muted');
+        renderPublicArticles();
+      }
+    }
+
+    function unlockCmsPanel() {
+      var val = (document.getElementById('cms-pin-input').value || '').trim();
+      var err = document.getElementById('cms-pin-error');
+      if (val === '1405') {
+        cmsUnlocked = true;
+        err.setAttribute('hidden', '');
+        document.getElementById('cms-gate').setAttribute('hidden', '');
+        document.getElementById('cms-panel').removeAttribute('hidden');
+        renderCmsPostsList();
+      } else {
+        err.removeAttribute('hidden');
+      }
+    }
+
+    function lockCmsPanel() {
+      cmsUnlocked = false;
+      document.getElementById('cms-pin-input').value = '';
+      document.getElementById('cms-panel').setAttribute('hidden', '');
+      document.getElementById('cms-gate').removeAttribute('hidden');
+    }
+
+    function execEditorCmd(cmd, value) {
+      document.getElementById('cms-editor').focus();
+      document.execCommand(cmd, false, value || null);
+    }
+
+    function applyEditorFont(font) {
+      execEditorCmd('fontName', font);
+    }
+
+    function applyEditorSize(size) {
+      execEditorCmd('fontSize', size);
+    }
+
+    function insertEditorQuote() {
+      var editor = document.getElementById('cms-editor');
+      editor.focus();
+      document.execCommand('insertHTML', false, '<blockquote class="border-r-4 border-accent pr-md my-sm text-accent-light italic">متن نقل‌قول حقوقی یا ماده قانونی...</blockquote><p><br></p>');
+    }
+
+    function insertEditorLink() {
+      var url = prompt('آدرس لینک (URL) را وارد کنید:', 'https://');
+      if (!url) return;
+      var text = prompt('متن نمایشی لینک را وارد کنید:', 'مشاهده متن قانون / لینک مرتبط');
+      if (!text) text = url;
+      document.getElementById('cms-editor').focus();
+      document.execCommand('insertHTML', false, '<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer" class="text-accent underline">' + escapeHtml(text) + '</a> ');
+    }
+
+    function handleCmsImageUpload(input) {
+      if (!input.files || !input.files[0]) return;
+      var reader = new FileReader();
+      reader.onload = function (ev) {
+        document.getElementById('cms-image-url').value = ev.target.result;
+      };
+      reader.readAsDataURL(input.files[0]);
+    }
+
+    function insertImageIntoEditor() {
+      var url = (document.getElementById('cms-image-url').value || '').trim();
+      if (!url) return;
+      var width = document.getElementById('cms-image-size').value || '100%';
+      var align = document.getElementById('cms-image-align').value || 'center';
+      var margin = align === 'center' ? '12px auto' : (align === 'left' ? '12px auto 12px 0' : '12px 0 12px auto');
+      document.getElementById('cms-editor').focus();
+      document.execCommand('insertHTML', false, '<img src="' + escapeHtml(url) + '" alt="تصویر مطلب حقوقی" style="width:' + width + ';max-width:100%;display:block;margin:' + margin + ';border-radius:8px;border:1px solid #314863;"><p><br></p>');
+    }
+
+    function resetCmsForm() {
+      document.getElementById('cms-edit-id').value = '';
+      document.getElementById('cms-editor-heading').textContent = 'افزودن نوشته یا خبر جدید';
+      document.getElementById('cms-submit-label').textContent = 'انتشار در سایت';
+      document.getElementById('cms-title').value = '';
+      document.getElementById('cms-post-type').value = 'article';
+      document.getElementById('cms-category').value = 'real-estate';
+      document.getElementById('cms-date').value = '۷ دی ۱۴۰۵';
+      document.getElementById('cms-readtime').value = '۵ دقیقه مطالعه';
+      document.getElementById('cms-summary').value = '';
+      document.getElementById('cms-editor').innerHTML = '<p>متن تحلیل حقوقی یا خبر جدید خود را اینجا بنویسید یا قالب‌بندی کنید...</p>';
+      document.getElementById('cms-image-url').value = '';
+      document.getElementById('cms-hashtags').value = '';
+      document.getElementById('cms-ref-link').value = '';
+      document.getElementById('cms-points').value = '';
+      document.getElementById('cms-is-featured').checked = false;
+      document.getElementById('cms-use-cover').checked = true;
+    }
+
+    function saveCmsPost() {
+      var title = (document.getElementById('cms-title').value || '').trim();
+      if (!title) {
+        alert('لطفاً عنوان مقاله یا خبر را وارد کنید.');
+        return;
+      }
+
+      var list = loadArticles();
+      var editId = document.getElementById('cms-edit-id').value;
+      var isFeatured = document.getElementById('cms-is-featured').checked;
+      var useCover = document.getElementById('cms-use-cover').checked;
+      var imgUrl = useCover ? (document.getElementById('cms-image-url').value || '').trim() : '';
+
+      var rawTags = (document.getElementById('cms-hashtags').value || '').split(/[\s،,]+/).filter(Boolean);
+      var hashtags = rawTags.map(function (t) { return t.charAt(0) === '#' ? t : '#' + t; });
+
+      var points = (document.getElementById('cms-points').value || '')
+        .split('\n')
+        .map(function (s) { return s.trim(); })
+        .filter(Boolean);
+
+      var postObj = {
+        id: editId || ('post-' + Date.now()),
+        postType: document.getElementById('cms-post-type').value,
+        category: document.getElementById('cms-category').value,
+        date: (document.getElementById('cms-date').value || '۷ دی ۱۴۰۵').trim(),
+        readTime: (document.getElementById('cms-readtime').value || '۵ دقیقه مطالعه').trim(),
+        isFeatured: isFeatured,
+        title: title,
+        summary: (document.getElementById('cms-summary').value || '').trim() || title,
+        bodyHtml: document.getElementById('cms-editor').innerHTML,
+        points: points,
+        hashtags: hashtags,
+        imageUrl: imgUrl,
+        imageWidth: document.getElementById('cms-image-size').value || '100%',
+        imageAlign: document.getElementById('cms-image-align').value || 'center',
+        refLink: (document.getElementById('cms-ref-link').value || '').trim()
+      };
+
+      if (isFeatured) {
+        list.forEach(function (item) { item.isFeatured = false; });
+      }
+
+      if (editId) {
+        var idx = list.findIndex(function (x) { return x.id === editId; });
+        if (idx !== -1) list[idx] = postObj;
+        else list.unshift(postObj);
+      } else {
+        list.unshift(postObj);
+      }
+
+      saveArticles(list);
+      renderCmsPostsList();
+      renderPublicArticles();
+      resetCmsForm();
+
+      var statusEl = document.getElementById('cms-save-status');
+      statusEl.removeAttribute('hidden');
+      setTimeout(function () { statusEl.setAttribute('hidden', ''); }, 3000);
+    }
+
+    function editCmsPost(id) {
+      var list = loadArticles();
+      var item = list.find(function (x) { return x.id === id; });
+      if (!item) return;
+
+      document.getElementById('cms-edit-id').value = item.id;
+      document.getElementById('cms-editor-heading').textContent = 'ویرایش مطلب';
+      document.getElementById('cms-submit-label').textContent = 'به‌روزرسانی مطلب';
+      document.getElementById('cms-title').value = item.title;
+      document.getElementById('cms-post-type').value = item.postType || 'article';
+      document.getElementById('cms-category').value = item.category || 'real-estate';
+      document.getElementById('cms-date').value = item.date || '۷ دی ۱۴۰۵';
+      document.getElementById('cms-readtime').value = item.readTime || '۵ دقیقه مطالعه';
+      document.getElementById('cms-summary').value = item.summary || '';
+      document.getElementById('cms-editor').innerHTML = item.bodyHtml || '';
+      document.getElementById('cms-image-url').value = item.imageUrl || '';
+      document.getElementById('cms-image-size').value = item.imageWidth || '100%';
+      document.getElementById('cms-image-align').value = item.imageAlign || 'center';
+      document.getElementById('cms-use-cover').checked = Boolean(item.imageUrl);
+      document.getElementById('cms-hashtags').value = (item.hashtags || []).join(' ');
+      document.getElementById('cms-ref-link').value = item.refLink || '';
+      document.getElementById('cms-points').value = (item.points || []).join('\n');
+      document.getElementById('cms-is-featured').checked = Boolean(item.isFeatured);
+    }
+
+    function deleteCmsPost(id) {
+      var list = loadArticles().filter(function (x) { return x.id !== id; });
+      saveArticles(list);
+      renderCmsPostsList();
+      renderPublicArticles();
+    }
+
+    function renderCmsPostsList() {
+      var list = loadArticles();
+      var container = document.getElementById('cms-posts-list');
+      var badge = document.getElementById('cms-total-badge');
+      if (badge) badge.textContent = list.length.toLocaleString('fa-IR');
+      container.innerHTML = '';
+
+      list.forEach(function (item) {
+        var row = document.createElement('div');
+        row.className = 'bg-surface border border-outline-subtle rounded-md p-sm flex flex-col gap-xs';
+        row.innerHTML =
+          '<div class="flex items-start justify-between gap-xs">' +
+            '<span class="font-label text-label-sm text-on-surface line-clamp-2">' + escapeHtml(item.title) + '</span>' +
+            (item.isFeatured ? '<span class="text-label-sm bg-accent text-on-accent px-xs rounded shrink-0">ویژه</span>' : '') +
+          '</div>' +
+          '<div class="flex items-center justify-between text-label-sm text-on-surface-muted">' +
+            '<span>' + escapeHtml(CATEGORY_LABELS[item.category] || 'حقوقی') + ' • ' + escapeHtml(item.date) + '</span>' +
+            '<div class="flex items-center gap-xs">' +
+              '<button type="button" onclick="editCmsPost(\'' + escapeHtml(item.id) + '\')" class="text-accent hover:text-accent-light cursor-pointer">ویرایش</button>' +
+              '<button type="button" onclick="deleteCmsPost(\'' + escapeHtml(item.id) + '\')" class="text-danger hover:underline cursor-pointer">حذف</button>' +
+            '</div>' +
+          '</div>';
+        container.appendChild(row);
+      });
+    }
+
+    // Initial render
+    renderPublicArticles();
+  
+    function openNeshanLocation(e, el) {
+      var webUrl = "https://neshan.org/maps/search/%D9%85%D8%B4%D9%87%D8%AF%20%D8%A7%D9%85%D8%A7%D9%85%20%D8%AE%D9%85%DB%8C%D9%86%DB%8C%2055";
+      try {
+        var cmsRaw = localStorage.getItem("lawyer_contact_cms_1405_v1");
+        if (cmsRaw) {
+          var cms = JSON.parse(cmsRaw);
+          if (cms && cms.neshan) webUrl = cms.neshan;
+        }
+      } catch (err) {}
+      if (el) el.setAttribute("href", webUrl);
+      var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || "");
+      if (!isMobile) return true;
+      if (e) e.preventDefault();
+      var appUrl = "neshan://search?q=" + encodeURIComponent("مشهد امام خمینی 55");
+      var openedWeb = false;
+      var fallbackTimer = setTimeout(function() {
+        if (!openedWeb && !document.hidden) {
+          openedWeb = true;
+          window.open(webUrl, "_blank", "noopener,noreferrer") || (window.location.href = webUrl);
+        }
+      }, 900);
+      window.addEventListener("pagehide", function() { clearTimeout(fallbackTimer); }, { once: true });
+      window.location.href = appUrl;
+      return false;
+    }
+  </script>
+
+
+</body></html>
